@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radio Mi Comuna RH · en pruebas</title>
+<meta name="description" content="Radio Mi Comuna RH: radio comunitaria y turística del valle del Río Hurtado. Página de prueba.">
+<style>
+  :root{
+    --verde:#1E4D33; --verde-claro:#2A6A47; --terracota:#B04A28; --dorado:#C5A15A;
+    --papel:#FBF7EF; --tinta:#1B2A22; --gris:#5E6A62; --linea:#DCD1BC; --crema:#F3ECDD;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    background:var(--papel); color:var(--tinta); line-height:1.55;
+    font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;
+  }
+  .contenedor{width:min(920px,100% - 36px);margin:0 auto}
+
+  header.tope{border-top:6px solid var(--dorado);padding:38px 0 10px}
+  .eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--terracota);font-weight:700}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;color:var(--verde);
+     font-size:clamp(38px,7vw,64px);line-height:1.04;letter-spacing:-.01em;margin:14px 0 12px}
+  .lead{font-size:clamp(17px,2.2vw,20px);color:var(--gris);max-width:62ch}
+  .prueba{display:inline-block;margin-top:18px;font-size:11px;letter-spacing:.14em;text-transform:uppercase;
+     font-weight:700;color:#fff;background:var(--terracota);padding:5px 10px;border-radius:2px}
+
+  .radio{margin:34px 0 8px;background:#fff;border:1px solid var(--linea);border-top:5px solid var(--terracota);
+     border-radius:6px;padding:26px 22px 22px;box-shadow:0 10px 28px rgba(27,42,34,.08)}
+  .radio__titulo{font-family:Georgia,"Times New Roman",serif;font-weight:400;color:var(--verde);font-size:26px;
+     text-align:center;margin-bottom:4px}
+  .radio__sub{text-align:center;color:var(--gris);font-size:14px;margin-bottom:18px}
+  .radio__widget{max-width:560px;margin:0 auto;min-height:170px;display:flex;align-items:center;justify-content:center}
+  .radio__nota{margin-top:16px;text-align:center;font-size:13.5px;color:var(--gris)}
+  .radio__nota b{color:var(--tinta)}
+
+  section.bloques{margin:44px 0 10px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+  .bloque{background:var(--crema);border-left:4px solid var(--dorado);padding:18px 18px 16px}
+  .bloque h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;color:var(--verde);font-size:21px;margin-bottom:6px}
+  .bloque p{font-size:14.5px;color:#3B4740}
+  .bloque .pronto{display:block;margin-top:8px;font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+     color:var(--terracota);font-weight:700}
+
+  footer.pie{border-top:1px solid var(--linea);margin-top:40px;padding:18px 0 34px;color:var(--gris);font-size:13px;
+     display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<div class="contenedor">
+  <header class="tope">
+    <span class="eyebrow">Valle del Río Hurtado · Región de Coquimbo</span>
+    <h1>Radio Mi Comuna RH</h1>
+    <p class="lead">Radio comunitaria y turística del valle, que se escucha por internet desde el celular o el computador. Avisos, música, patrimonio y cursos para vecinos, emprendedores y visitantes.</p>
+    <span class="prueba">Página de prueba · piloto</span>
+  </header>
+
+  <main>
+    <div class="radio" id="radio">
+      <h2 class="radio__titulo">Escúchanos en vivo</h2>
+      <p class="radio__sub">Si el reproductor no suena, en ese momento no estamos al aire.</p>
+      <div class="radio__widget">
+        <div data-type="newStreamPlayer"
+             data-publicToken="2766cdb2-e2f0-4fc2-ad89-d49393f9ae3e"
+             data-theme="light"
+             data-color="b04a28"
+             data-channelId="a3767966-e6e1-425b-9a9d-6132a2d88184"
+             data-rendered="false" class="cstrEmbed">
+          <a href="https://www.caster.fm">Shoutcast Hosting</a> <a href="https://www.caster.fm">Stream Hosting</a> <a href="https://www.caster.fm">Radio Server Hosting</a>
+        </div>
+      </div>
+      <p class="radio__nota"><b>Estamos en pruebas:</b> por ahora transmitimos en bloques cortos mientras ajustamos el sonido y la programación.</p>
+    </div>
+
+    <section class="bloques" aria-label="Qué traerá la radio">
+      <div class="bloque">
+        <h2>Comunidad y turismo</h2>
+        <p>Avisos del valle, emprendedores, patrimonios y datos útiles para quien nos visita.</p>
+      </div>
+      <div class="bloque">
+        <h2>Cielos oscuros</h2>
+        <p>Más adelante, cápsulas de la Brigada de Protección de los Cielos Oscuros de Río Hurtado.</p>
+        <span class="pronto">Más adelante</span>
+      </div>
+      <div class="bloque">
+        <h2>Música y cápsulas</h2>
+        <p>Música con licencia libre y permisos, audios propios y grabaciones del valle.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <span>Radio Mi Comuna RH · sitio en pruebas</span>
+    <span>Hecha en el valle del Río Hurtado</span>
+  </footer>
+</div>
+
+<script src="https://cdn.cloud.caster.fm/widgets/embed.js"></script>
+</body>
+</html>
